@@ -264,3 +264,39 @@
 //     console.log("The vowels ->",str[i],"is present.");
 //   }
 // }
+
+//*17
+//?Find the duplicate in the given string
+// let str = "hello";
+// for (let i = 0; i < str.length; i++) {
+//     for (let j = i+1; j < str.length; j++) {
+//         if(str[i]==str[j]){
+//             console.log("the duplicate in the given string is",str[i]);
+//         }
+//     }
+// }
+
+//*18
+//?Find the unique in the given string
+// let str = "hello";
+// let res = "";
+// for (let i = 0; i < str.length; i++) {
+//   if (!res.includes(str[i])) {
+//     res = res + str[i];
+//   }
+// }
+// console.log("the unique words in the given string is ", res.split(""));
+
+//*19
+//?Find the unique in the given string
+// let str = "hello";
+// let freq = {};
+// for (let i = 0; i < str.length; i++) {
+//   let ch = str[i];
+//   if (freq[ch]) {
+//     freq[ch]++;
+//   } else {
+//     freq[ch] = 1;
+//   }
+// }
+// console.log(freq);
