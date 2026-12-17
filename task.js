@@ -300,3 +300,91 @@
 //   }
 // }
 // console.log(freq);
+
+/*20
+//? Sorting the values in an array
+
+// let arr = [1, 5, 2, 4, 3];
+// for (let i = 0; i < arr.length; i++) {
+//   for (let j = i + 1; j < arr.length; j++) {
+//     if (arr[j] > arr[j + 1]) {
+//       let temp = arr[j];
+//       arr[j] = arr[j + 1];
+//       arr[j + 1] = temp;
+//     }
+//   }
+// }
+// console.log(arr);
+
+//*21
+//? remove duplicate from the array
+
+// let arr = [10, 20, 30, 10, 20];
+// let arr2 = [];
+// for(let i = 0 ;i<arr.length;i++){
+//   if(!arr2.includes(arr[i])){
+//     arr2.push(arr[i])
+//   }
+// }
+// console.log(arr2);
+
+//*22
+//?using filter
+
+// let arr = [10, 20, 30, 10, 20];
+// let arr2 = [];
+// arr.filter((e) => {
+//   if (!arr2.includes(e)) {
+//     arr2.push(e);
+//   }
+// });
+// console.log(arr2);
+
+//*23
+//?reduce
+
+// let arr = [10, 20, 30, 10, 20];
+// let result = arr.reduce((acc,curr)=>{
+//     if(!acc.includes(curr)){
+//       acc.push(curr);
+//     }
+//     return acc;
+// },[])
+// console.log(result);
+
+//*24
+//?find common elements from 2 arrays
+
+// let arr = [10, 20, 30, 40, 60];
+// let arr2 = [40, 50, 60, 20, 10],arr3=[];
+// for (let i = 0; i < arr.length; i++) {
+//   if (arr2.includes(arr[i])) {
+//     arr3.push(arr[i]);
+//   }
+// }
+// console.log(arr3);
+
+//*25
+//?using filter
+
+// let arr = [10, 20, 30, 40, 60];
+// let arr2 = [40, 50, 60, 20, 10],arr3=[];
+// arr.filter((e) => {
+//   if (arr2.includes(e)) {
+//     arr3.push(e);
+//   }
+// });
+// console.log(arr3);
+
+//*26
+//?using reduce
+
+// let arr = [10, 20, 30, 40, 60];
+// let arr2 = [40, 50, 60, 20, 10];
+// let result = arr.reduce((acc,curr)=>{
+//     if(arr2.includes(curr)&& !acc.includes(curr)){
+//       acc.push(curr);
+//     }
+//     return acc;
+// },[])
+// console.log(result);
